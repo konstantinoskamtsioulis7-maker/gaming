@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GAMING — νέα, παιχνίδια και gaming guides.">
+  <title>GAMING | Level Up</title>
+  <style>
+    :root {
+      --bg: #080914; --panel: #111326; --text: #f5f7ff; --muted: #a7abc4;
+      --cyan: #00f5ff; --pink: #ff35c8; --purple: #8c4dff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text); background:
+        radial-gradient(ellipse at 15% 0%, #202052 0, transparent 38%),
+        radial-gradient(ellipse at 90% 25%, #351044 0, transparent 30%), var(--bg);
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, 92%); margin: auto; }
+    header { position: sticky; top: 0; z-index: 5; background: #080914dd; backdrop-filter: blur(14px); border-bottom: 1px solid #292b49; }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-size: 1.55rem; font-weight: 950; letter-spacing: 2px; }
+    .logo span { color: var(--cyan); text-shadow: 0 0 15px var(--cyan); }
+    .links { display: flex; gap: 22px; color: var(--muted); font-weight: 650; }
+    .links a:hover { color: var(--cyan); }
+    .hero { padding: 92px 0 78px; text-align: center; }
+    .tag { display: inline-block; border: 1px solid #4d477e; border-radius: 99px; padding: 8px 14px; color: var(--cyan); background: #11152b; font-size: .82rem; letter-spacing: 1.5px; }
+    h1 { font-size: clamp(3rem, 9vw, 6.2rem); line-height: .98; margin: 22px 0; font-weight: 1000; letter-spacing: -3px; }
+    h1 span { color: var(--cyan); text-shadow: 0 0 14px #00f5ff88, 0 0 38px #00f5ff55; }
+    .hero p { color: var(--muted); font-size: 1.12rem; max-width: 620px; margin: 0 auto 28px; line-height: 1.7; }
+    .btn { display: inline-block; padding: 13px 22px; border-radius: 10px; font-weight: 850; background: var(--cyan); color: #071014; box-shadow: 0 0 22px #00f5ff55; transition: .2s; }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 0 32px #00f5ff99; }
+    section { padding: 48px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 22px; }
+    h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .game { background: linear-gradient(145deg, #171a35, #0d0f20); border: 1px solid #303354; border-radius: 18px; overflow: hidden; transition: .22s; }
+    .game:hover { transform: translateY(-6px); border-color: var(--cyan); box-shadow: 0 10px 35px #00f5ff18; }
+    .art { height: 155px; display: grid; place-items: center; font-size: 3.8rem; background: radial-gradient(circle at 50% 40%, #343b80, #17152c 68%); }
+    .game:nth-child(2) .art { background: radial-gradient(circle, #64265e, #20152e 70%); }
+    .game:nth-child(3) .art { background: radial-gradient(circle, #145d68, #101c31 70%); }
+    .game-content { padding: 19px; }
+    .game h3 { margin: 0 0 8px; font-size: 1.25rem; }
+    .game p { color: var(--muted); line-height: 1.55; margin: 0 0 16px; }
+    .pill { color: var(--cyan); font-size: .78rem; font-weight: 800; letter-spacing: 1px; }
+    .feature { background: linear-gradient(100deg, #171932, #241536); border: 1px solid #3c3564; border-radius: 20px; padding: 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .feature p { color: var(--muted); line-height: 1.6; margin-bottom: 0; }
+    .feature-icon { font-size: 3.5rem; }
+    footer { border-top: 1px solid #292b49; padding: 28px 0; color: var(--muted); text-align: center; margin-top: 45px; }
+    @media (max-width: 760px) {
+      .links { gap: 12px; font-size: .9rem; }
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 70px 0 55px; }
+      .section-head { align-items: start; flex-direction: column; }
+      .feature { align-items: start; }
+    }
+    @media (max-width: 430px) { nav { align-items: start; flex-direction: column; padding: 14px 0; } .links { flex-wrap: wrap; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="logo" href="#home">GAM<span>ING</span></a>
+      <div class="links">
+        <a href="#home">Αρχική</a>
+        <a href="#games">Παιχνίδια</a>
+        <a href="#guides">Guides</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="tag">⚡ YOUR NEXT LEVEL STARTS HERE</div>
+      <h1>PLAY. <span>WIN.</span><br>REPEAT.</h1>
+      <p>Καλώς ήρθες στο GAMING! Ανακάλυψε παιχνίδια, gaming ιδέες και tips. Εδώ κάθε παίκτης ανεβαίνει level.</p>
+      <a class="btn" href="#games">ΕΞΕΡΕΥΝΗΣΕ ΤΑ GAMES ↓</a>
+    </section>
+
+    <section class="wrap" id="games">
+      <div class="section-head">
+        <div><h2>🎮 Δημοφιλή παιχνίδια</h2><p>Διάλεξε το επόμενο game σου.</p></div>
+        <span class="pill">GAMING ZONE</span>
+      </div>
+      <div class="grid">
+        <article class="game">
+          <div class="art" aria-hidden="true">🚘</div>
+          <div class="game-content">
+            <span class="pill">OPEN WORLD</span>
+            <h3>Grand Theft Auto</h3>
+            <p>Εξερεύνησε πόλεις, αποστολές και τον κόσμο του GTA.</p>
+          </div>
+        </article>
+        <article class="game">
+          <div class="art" aria-hidden="true">🔺</div>
+          <div class="game-content">
+            <span class="pill">RHYTHM PLATFORMER</span>
+            <h3>Geometry Dash</h3>
+            <p>Πήδα στον ρυθμό, δημιούργησε levels και δοκίμασε τα skills σου.</p>
+          </div>
+        </article>
+        <article class="game">
+          <div class="art" aria-hidden="true">🧱</div>
+          <div class="game-content">
+            <span class="pill">CREATIVE WORLD</span>
+            <h3>Roblox</h3>
+            <p>Παίξε διαφορετικές εμπειρίες και ανακάλυψε νέους κόσμους.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="guides">
+      <div class="feature">
+        <div>
+          <span class="pill">LEVEL UP YOUR GAME</span>
+          <h2 style="margin-top:9px">Gaming guides & tips</h2>
+          <p>Σύντομα θα βρεις εδώ οδηγούς, προτάσεις παιχνιδιών και συμβουλές για καλύτερο gaming.</p>
+        </div>
+        <div class="feature-icon" aria-hidden="true">🏆</div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 GAMING · Φτιαγμένο για gamers 💜</div></footer>
+</body>
+</html>
